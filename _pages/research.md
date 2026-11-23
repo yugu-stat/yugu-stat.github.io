@@ -36,7 +36,7 @@ Papers Under Review or In Revision
 ======  
 1. Simancas-Pallares MA, Gormley A, Shrestha P, **Gu Y**, Cho H, Spangler HD, Burk Z, Smith M, Dashper S, Burgner D, Ferreira Zandoná AG, Ginnis J, Vann WF, Esberg A, Roach J, Ribeiro A, Wu D, Silva MJ, Holgerson PL, Haworth S, Johansson I, North KE, Divaris K. Evidence for Clinical Subtypes of Early Childhood Caries.  
 1. Wang Y, Deng Y, **Gu Y**, Wang Y, Zeng D. Debiased Inference for High-Dimensional Regression Models Based on Profile M-Estimation. 
-1. **Gu Y**, Xu Y, Sang P. Varying Coefficient Model for Longitudinal Data with Informative Observation Times. Major revision requested by *The Annals of Applied Statistics*. 
+1. **Gu Y**, Xu Y, Sang P. Varying Coefficient Model for Longitudinal Data with Informative Observation Times. Minor revision requested by *The Annals of Applied Statistics*. 
 1. Qi C<sup>#</sup>, Kang K, **Gu Y**$^\dagger$. Semiparametric Functional Multistate Modeling of Alzheimer’s Disease Progression with Imaging Biomarkers. 
 1. Hu J<sup>#</sup>, **Gu Y**$^\dagger$. SPOT-IC: Improving Prediction for Interval-Censored Data via Survival Probability Transfer. 
 1. Shrestha P, Graff M, **Gu Y**, Wang Y, Ahn HS, Nguyen KN, Khanna A, Avery CL, Highland HM, Ginnis J, Simancas-Pallares MA, Ferreira Zandoná AG, Alotaibi RN, Lin DY, Preisser JS, Slade GD, Marazita ML, North KE, Divaris K. Genomic basis of the developmental defects of enamel and sex-specific effects.
