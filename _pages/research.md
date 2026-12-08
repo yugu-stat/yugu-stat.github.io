@@ -8,7 +8,7 @@ author_profile: true
 {% include base_path %}
 
 <sub><sup>$^\dagger$ indicates corresponding author; $^\*$ indicates equal contribution; <sup>#</sup> indicates student author under my supervision. </sup></sub>
-1. **Gu Y**$^\dagger$, Zeng D, Lin DY. Prediction-Oriented Transfer Learning for Survival Analysis. *Biometrics*, 2026. 
+1. **Gu Y**$^\dagger$, Zeng D, Lin DY. [Prediction-Oriented Transfer Learning for Survival Analysis](https://arxiv.org/abs/2603.11465). *Biometrics*, 2026. 
 1. Ye Z, Wang Y, **Gu Y**, Kang K. [Beyond Overall Diagnosis: A Longitudinal Multi-Domain Latent Structure Model for Domain-specific Parkinson's Disease Progression](https://www.tandfonline.com/doi/abs/10.1080/01621459.2026.2721714). *Journal of the American Statistical Association*, 2026.
 1. Lyu R<sup>#</sup>, Jiang J, Lam KF, **Gu Y**$^\dagger$. [Evaluating Time-Varying and Heterogeneous Efficacy of COVID-19 Antiviral Drugs](https://www.tandfonline.com/doi/full/10.1080/19466315.2026.2709381). *Statistics in Biopharmaceutical Research*, 2026. 
 1. Fang J$^\*$, **Gu Y**$^\*$, Yin G. [Pseudo-death: A New Measure to Evaluate Composite Outcomes in Survival Analysis](https://academic.oup.com/jrsssc/advance-article-abstract/doi/10.1093/jrsssc/qlag030/8699849). *Journal of the Royal Statistical Society: Series C*, 2026.
