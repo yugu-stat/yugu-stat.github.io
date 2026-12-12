@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "PhD Students"
+title: "Current PhD Students"
 permalink: /people/
 author_profile: true
 ---
